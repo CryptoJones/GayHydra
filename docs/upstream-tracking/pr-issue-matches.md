@@ -1,6 +1,6 @@
 # Upstream NSA/ghidra: PR ↔ Issue matches
 
-Snapshot: 630 open PRs scanned. 174 PR→open-issue closing-references found, across 171 distinct PRs and 172 distinct issues.
+Snapshot: 631 open PRs scanned. 175 PR→open-issue closing-references found, across 172 distinct PRs and 173 distinct issues.
 
 Sorted by issue upvotes (desc), then by PR size (asc). Refreshed nightly by `.github/workflows/upstream-crossref-refresh.yml`.
 
@@ -45,6 +45,7 @@ Sorted by issue upvotes (desc), then by PR size (asc). Refreshed nightly by `.gi
 | 0 | [#4639](https://github.com/NationalSecurityAgency/ghidra/issues/4639) Type propagation through INDIRECT ops from call clobbers leads to wrong type inference | [#4759](https://github.com/NationalSecurityAgency/ghidra/pull/4759) decompiler: Don't propagate types through call clobbers | @tavianator | +2/-0 | 2022-11-18 |
 | 0 | [#10232](https://github.com/NationalSecurityAgency/ghidra/issues/10232) Decompiler: AddTreeState::buildTree casts a union-typed Varnode's data-type to TypePointer | [#10379](https://github.com/NationalSecurityAgency/ghidra/pull/10379) Decompiler: only compare pointed-to size in AddTreeState::buildTree for pointers | @ThreadCrash | +2/-1 | 2026-12-02 |
 | 0 | [#8754](https://github.com/NationalSecurityAgency/ghidra/issues/8754) BSim: Include signature filename in 'already exists' warning | [#8755](https://github.com/NationalSecurityAgency/ghidra/pull/8755) BSim: Extend warning message for existing signature files | @gemesa | +2/-1 | 2025-12-10 |
+| 0 | [#10410](https://github.com/NationalSecurityAgency/ghidra/issues/10410) CR16C: EXCP stack stores overlap and RETX reads a different frame | [#10418](https://github.com/NationalSecurityAgency/ghidra/pull/10418) Fix CR16C EXCP stack frame and saved PC encoding | @TeaShaman-cyber | +2/-2 | 2026-12-07 |
 | 0 | [#10397](https://github.com/NationalSecurityAgency/ghidra/issues/10397) Demangler: signature not applied to functions with no parameters, or with one parameter of their own class type (master, since GP-7513) | [#10398](https://github.com/NationalSecurityAgency/ghidra/pull/10398) Demangler: fix the check that skips an already applied signature | @zerotohero3 | +2/-2 | 2026-12-05 |
 | 0 | [#5703](https://github.com/NationalSecurityAgency/ghidra/issues/5703) x86: SHR incorrectly zeroing the OF flag | [#9622](https://github.com/NationalSecurityAgency/ghidra/pull/9622) Set OF from the original MSB on 1-bit SHR and SHRD | @xop01 | +2/-2 | 2026-09-13 |
 | 0 | [#8269](https://github.com/NationalSecurityAgency/ghidra/issues/8269) PIC18: RLNCF and RRNCF implement wrong logic – shift instead of rotate | [#8270](https://github.com/NationalSecurityAgency/ghidra/pull/8270) Fix PIC18 RLNCF and RRNCF instructions to use rotate instead of shift | @simonabler | +2/-2 | 2025-06-18 |
