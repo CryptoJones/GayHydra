@@ -1,6 +1,6 @@
 # Upstream NSA/ghidra: PR ↔ Issue matches
 
-Snapshot: 689 open PRs scanned. 187 PR→open-issue closing-references found, across 184 distinct PRs and 185 distinct issues.
+Snapshot: 697 open PRs scanned. 187 PR→open-issue closing-references found, across 184 distinct PRs and 185 distinct issues.
 
 Sorted by issue upvotes (desc), then by PR size (asc). Refreshed nightly by `.github/workflows/upstream-crossref-refresh.yml`.
 
