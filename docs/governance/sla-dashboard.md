@@ -1,6 +1,6 @@
 # Queue-health dashboard
 
-Generated 2026-12-24 by `scripts/sla-dashboard.py`
+Generated 2026-12-25 by `scripts/sla-dashboard.py`
 (`.github/workflows/sla-dashboard.yml`, nightly). Metrics defined in
 [PR_QUEUE_POLICY.md](PR_QUEUE_POLICY.md) / [TRIAGE_SLA.md](TRIAGE_SLA.md).
 
