@@ -1,6 +1,6 @@
 # Upstream NSA/ghidra: PR ↔ Issue matches
 
-Snapshot: 690 open PRs scanned. 184 PR→open-issue closing-references found, across 181 distinct PRs and 182 distinct issues.
+Snapshot: 694 open PRs scanned. 186 PR→open-issue closing-references found, across 183 distinct PRs and 184 distinct issues.
 
 Sorted by issue upvotes (desc), then by PR size (asc). Refreshed nightly by `.github/workflows/upstream-crossref-refresh.yml`.
 
@@ -137,7 +137,9 @@ Sorted by issue upvotes (desc), then by PR size (asc). Refreshed nightly by `.gi
 | 0 | [#7341](https://github.com/NationalSecurityAgency/ghidra/issues/7341) Xtensa relocation: some types not implemented  | [#10630](https://github.com/NationalSecurityAgency/ghidra/pull/10630) Xtensa: apply R_XTENSA_SLOT0_OP relocations to CALLn and L32R | @myagizmaktav | +78/-3 | 2026-12-23 |
 | 0 | [#8998](https://github.com/NationalSecurityAgency/ghidra/issues/8998) V850: Add p-code emulation test classes | [#8997](https://github.com/NationalSecurityAgency/ghidra/pull/8997) V850: Add p-code emulation test classes | @mmmorks | +84/-0 | 2026-02-22 |
 | 0 | [#9474](https://github.com/NationalSecurityAgency/ghidra/issues/9474) Decompiler drops a 64-bit return value when the caller consumes only the high 32 bits, emitting a read of a never-assigned `extraout_var` | [#9475](https://github.com/NationalSecurityAgency/ghidra/pull/9475) #9474 Decompiler: Don't truncate a pending call-output trial to an unjustifiable piece | @nokitoino | +86/-0 | 2026-08-06 |
+| 0 | [#6325](https://github.com/NationalSecurityAgency/ghidra/issues/6325) The CParser script chokes on character literals with \x escape sequences in it. | [#10689](https://github.com/NationalSecurityAgency/ghidra/pull/10689) CParser: support hex escapes in literals and fix character values | @MayankKilhor | +79/-8 | 2027-01-01 |
 | 0 | [#9044](https://github.com/NationalSecurityAgency/ghidra/issues/9044) Decompiler fails to create a new local variable when stack addresses is constructed with binary or | [#9428](https://github.com/NationalSecurityAgency/ghidra/pull/9428) Decompiler: Detect stack local variable addresses constructed with binary OR | @CUB3D | +72/-15 | 2026-07-29 |
+| 0 | [#10663](https://github.com/NationalSecurityAgency/ghidra/issues/10663) CreateFunctionCmd leaves other functions' bodies cut when function creation fails | [#10688](https://github.com/NationalSecurityAgency/ghidra/pull/10688) Restore function bodies when CreateFunctionCmd fails | @MayankKilhor | +73/-15 | 2027-01-01 |
 | 0 | [#9470](https://github.com/NationalSecurityAgency/ghidra/issues/9470) Pass-through wrapper (`return callee(...)`) recovered as `void`; even when the callee's prototype is committed | [#9471](https://github.com/NationalSecurityAgency/ghidra/pull/9471) #9470 Recover pass-through return values when the callee prototype is known | @nokitoino | +89/-1 | 2026-08-06 |
 | 0 | [#8438](https://github.com/NationalSecurityAgency/ghidra/issues/8438) BSim: Add option to list PostgreSQL BSim databases | [#8439](https://github.com/NationalSecurityAgency/ghidra/pull/8439) BSim: Add listdatabases subcommand to bsim_ctl | @gemesa | +75/-18 | 2025-08-14 |
 | 0 | [#6711](https://github.com/NationalSecurityAgency/ghidra/issues/6711) CParser: Array size from enum is always 0. | [#9842](https://github.com/NationalSecurityAgency/ghidra/pull/9842) Resolve C enum constants in array bounds | @rudycelekli | +86/-10 | 2026-10-12 |
